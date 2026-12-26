@@ -1,0 +1,5 @@
+bin/
+obj/
+lightfx/out/
+*.user
+.vs/

@@ -1,0 +1,18 @@
+{
+	"name" : "AWFX Monitor Lights",
+	"description" : "Drives the Alienware AW3418DW monitor lights from the game: police lights during assaults, amber between them, blue in stealth. Needs 'awfx serve' running.",
+	"author" : "awfx",
+	"version" : "1.0",
+	"blt_version" : 2,
+	"priority" : 0,
+	"hooks" : [
+		{ "hook_id" : "lib/setups/menusetup", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/setups/gamesetup", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/setups/setup", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/managers/hud/hudassaultcorner", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/managers/group_ai_states/groupaistatebase", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/units/beings/player/states/playerbleedout", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/units/beings/player/states/playertased", "script_path" : "awfx.lua" },
+		{ "hook_id" : "lib/units/beings/player/states/playerarrested", "script_path" : "awfx.lua" }
+	]
+}
